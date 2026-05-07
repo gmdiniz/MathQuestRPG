@@ -1,0 +1,353 @@
+{
+  "journey_id": "1.4",
+  "journey_name": "Medidas e Tempo",
+  "thematic_unit": "Grandezas e Medidas",
+  "order": 4,
+  "episodes": [
+    {
+      "episode_id": "1.4.1",
+      "episode_name": "Medindo com o Bastão Mágico",
+      "knowledge_object": "Medidas de comprimento, massa e capacidade; Comparação e ordenação",
+      "bncc_skills": ["EF01MA15", "EF01MA16"],
+      "order": 1,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe tem duas espadas. A espada vermelha é mais longa que a azul. Qual é MAIOR (mais comprida)?",
+          "options": [{"key":"A","value":"A espada azul"},{"key":"B","value":"A espada vermelha"},{"key":"C","value":"As duas são iguais"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Mais longa = maior comprimento. A espada vermelha é maior!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão e a Bruxa pesaram seus baús de tesouro. O baú do Dragão é mais pesado. Qual tem MAIOR massa?",
+          "options": [{"key":"A","value":"O baú da Bruxa"},{"key":"B","value":"O baú do Dragão"},{"key":"C","value":"Os dois são iguais"},{"key":"D","value":"Depende do tesouro"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! Mais pesado = maior massa. O baú do Dragão tem maior massa!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada tem dois jarros de poção. Um é alto e fino (cabe pouco), outro é baixo e largo (cabe muito). Qual tem MAIOR capacidade?",
+          "options": [{"key":"A","value":"O jarro alto e fino"},{"key":"B","value":"O jarro baixo e largo"},{"key":"C","value":"Os dois têm a mesma capacidade"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Maior capacidade = cabe mais líquido. O jarro baixo e largo cabe mais!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro quer saber quem é mais alto: ele mesmo (usando como medida) ou a Bruxa. Como ele pode descobrir?",
+          "options": [{"key":"A","value":"Olhando só para a Bruxa"},{"key":"B","value":"Ficando lado a lado e comparando"},{"key":"C","value":"Pesando os dois"},{"key":"D","value":"Contando os anos de vida"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Para comparar alturas, ficamos lado a lado. Comparação direta!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe mede o corredor do castelo usando seus passos. Ele deu 10 passos. A Fada deu 15 passos no mesmo corredor. Quem tem o passo MAIOR (mais comprido)?",
+          "options": [{"key":"A","value":"O Príncipe (10 passos)"},{"key":"B","value":"A Fada (15 passos)"},{"key":"C","value":"Os dois têm passos iguais"},{"key":"D","value":"Não dá para comparar"}],
+          "correct_answer": "A",
+          "feedback": "Excelente! Se o corredor tem o mesmo tamanho e o Príncipe deu MENOS passos, cada passo seu é maior!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "ordering",
+          "statement": "O Cavaleiro ordenou objetos do mais curto ao mais longo: lápis (10 cm), régua (30 cm), palito (5 cm). Qual a ordem correta?",
+          "options": [{"key":"A","value":"Palito, lápis, régua"},{"key":"B","value":"Régua, lápis, palito"},{"key":"C","value":"Lápis, palito, régua"},{"key":"D","value":"Palito, régua, lápis"}],
+          "correct_answer": "A",
+          "feedback": "Correto! Do mais curto ao mais longo: palito (5), lápis (10), régua (30)!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa quer comparar o peso de três poções. A poção A pesa mais que B, e B pesa mais que C. Qual é a MAIS LEVE?",
+          "options": [{"key":"A","value":"Poção A"},{"key":"B","value":"Poção B"},{"key":"C","value":"Poção C"},{"key":"D","value":"Todas iguais"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! A > B > C em peso. A poção C é a mais leve!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão tem 3 barris de água mágica: pequeno (2 litros), médio (5 litros), grande (8 litros). Qual tem MENOR capacidade?",
+          "options": [{"key":"A","value":"O barril grande"},{"key":"B","value":"O barril médio"},{"key":"C","value":"O barril pequeno"},{"key":"D","value":"Todos iguais"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 2 litros < 5 litros < 8 litros. O barril pequeno tem menor capacidade!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada mediu a altura das três árvores mágicas com palmos. Árvore 1 = 20 palmos, Árvore 2 = 15 palmos, Árvore 3 = 25 palmos. Qual é a mais ALTA?",
+          "options": [{"key":"A","value":"Árvore 1 (20 palmos)"},{"key":"B","value":"Árvore 2 (15 palmos)"},{"key":"C","value":"Árvore 3 (25 palmos)"},{"key":"D","value":"Todas iguais"}],
+          "correct_answer": "C",
+          "feedback": "Exato! 25 palmos é maior que 20 e 15. A Árvore 3 é a mais alta!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe usa uma régua para medir o caminho. Uma régua é um instrumento de medida...",
+          "options": [{"key":"A","value":"Não convencional (qualquer objeto)"},{"key":"B","value":"Convencional (padronizado para todos usarem)"},{"key":"C","value":"Apenas para pesar"},{"key":"D","value":"Apenas para medir líquidos"}],
+          "correct_answer": "B",
+          "feedback": "Correto! A régua é um instrumento convencional (padronizado). Todos medem a mesma coisa com ela!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro mede o comprimento com o pé. O Príncipe mede o mesmo objeto com o pé dele. Eles obtêm resultados diferentes. Por quê?",
+          "options": [{"key":"A","value":"Porque os objetos mudaram de tamanho"},{"key":"B","value":"Porque os pés são de tamanhos diferentes (medida não convencional)"},{"key":"C","value":"Porque um deles errou"},{"key":"D","value":"Porque os números são diferentes"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Medidas não convencionais (palmo, pé) variam de pessoa para pessoa. Por isso usamos medidas padronizadas!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "ordering",
+          "statement": "A Bruxa quer ordenar do mais pesado ao mais leve: pedra (1 kg), pena (quase nada), livro (500 g), maçã (150 g).",
+          "options": [{"key":"A","value":"Pedra, livro, maçã, pena"},{"key":"B","value":"Pena, maçã, livro, pedra"},{"key":"C","value":"Livro, pedra, maçã, pena"},{"key":"D","value":"Pedra, maçã, livro, pena"}],
+          "correct_answer": "A",
+          "feedback": "Correto! 1 kg (pedra) > 500 g (livro) > 150 g (maçã) > pena (quase nada). Ordenação correta!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão quer saber qual pote de poção cabe mais água. O pote A leva 20 conchinhas e o pote B leva 35 conchinhas. Qual tem maior capacidade?",
+          "options": [{"key":"A","value":"Pote A (20 conchinhas)"},{"key":"B","value":"Pote B (35 conchinhas)"},{"key":"C","value":"Os dois são iguais"},{"key":"D","value":"Depende do tamanho da conchinha"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Usando a mesma conchinha, 35 > 20. O pote B tem maior capacidade!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada mediu o mesmo comprimento com dois instrumentos: palmo (resultou 12) e régua de 10 cm (resultou 6). Quantos centímetros tem o comprimento?",
+          "options": [{"key":"A","value":"12 cm"},{"key":"B","value":"60 cm"},{"key":"C","value":"6 cm"},{"key":"D","value":"Não dá para calcular"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! A régua de 10 cm usada 6 vezes = 6 × 10 = 60 cm. Você sabe converter!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe tem 3 caixas: A (pesada, grande), B (leve, pequena), C (pesada, pequena). Qual é a relação entre tamanho e peso neste caso?",
+          "options": [{"key":"A","value":"Objetos grandes são sempre mais pesados"},{"key":"B","value":"Tamanho e peso não têm relação necessária"},{"key":"C","value":"Objetos pequenos são sempre mais leves"},{"key":"D","value":"Objetos pesados são sempre grandes"}],
+          "correct_answer": "B",
+          "feedback": "Ótima reflexão! A caixa C é pequena mas pesada. Tamanho e peso não têm relação direta obrigatória!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.4.2",
+      "episode_name": "O Relógio das Horas Mágicas",
+      "knowledge_object": "Medidas de tempo: períodos do dia, dias da semana, meses, anos",
+      "bncc_skills": ["EF01MA17"],
+      "order": 2,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe acorda cedo, quando o sol está nascendo. Em que período do dia ele acorda?",
+          "options": [{"key":"A","value":"À tarde"},{"key":"B","value":"À noite"},{"key":"C","value":"De manhã"},{"key":"D","value":"Ao meio-dia"}],
+          "correct_answer": "C",
+          "feedback": "Correto! O sol nasce de manhã. O Príncipe acorda de manhã!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Qual período do dia vem DEPOIS da manhã?",
+          "options": [{"key":"A","value":"Noite"},{"key":"B","value":"Tarde"},{"key":"C","value":"Madrugada"},{"key":"D","value":"Amanhecer"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Manhã → Tarde → Noite → Madrugada. Depois da manhã vem a tarde!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada vai ao mercado toda segunda-feira. Qual é o primeiro dia da semana?",
+          "options": [{"key":"A","value":"Domingo"},{"key":"B","value":"Segunda-feira"},{"key":"C","value":"Sábado"},{"key":"D","value":"Terça-feira"}],
+          "correct_answer": "A",
+          "feedback": "Correto! O primeiro dia da semana é o Domingo. Segunda-feira é o segundo dia!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Quantos dias tem uma semana no Reino das Primeiras Somas?",
+          "options": [{"key":"A","value":"5"},{"key":"B","value":"6"},{"key":"C","value":"7"},{"key":"D","value":"8"}],
+          "correct_answer": "C",
+          "feedback": "Exato! Uma semana tem 7 dias: Domingo, Segunda, Terça, Quarta, Quinta, Sexta, Sábado!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão começa um treino numa segunda-feira. Treina por 3 dias seguidos. Em que dia termina?",
+          "options": [{"key":"A","value":"Quarta-feira"},{"key":"B","value":"Quinta-feira"},{"key":"C","value":"Sexta-feira"},{"key":"D","value":"Terça-feira"}],
+          "correct_answer": "A",
+          "feedback": "Correto! Segunda (1º dia), Terça (2º dia), Quarta (3º dia). O Dragão termina na Quarta!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa tem um calendário. Janeiro é o primeiro mês. Qual é o segundo mês do ano?",
+          "options": [{"key":"A","value":"Janeiro"},{"key":"B","value":"Fevereiro"},{"key":"C","value":"Março"},{"key":"D","value":"Dezembro"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Janeiro (1º), Fevereiro (2º). O segundo mês é Fevereiro!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "ordering",
+          "statement": "Coloque os períodos do dia em ordem: Tarde, Noite, Manhã, Madrugada",
+          "options": [{"key":"A","value":"Manhã, Tarde, Noite, Madrugada"},{"key":"B","value":"Madrugada, Manhã, Tarde, Noite"},{"key":"C","value":"Tarde, Manhã, Noite, Madrugada"},{"key":"D","value":"Noite, Tarde, Manhã, Madrugada"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Madrugada → Manhã → Tarde → Noite → (nova Madrugada). Esse é o ciclo do dia!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe tem aula de espada toda terça e quinta. Quantos dias por semana ele treina?",
+          "options": [{"key":"A","value":"1 dia"},{"key":"B","value":"2 dias"},{"key":"C","value":"3 dias"},{"key":"D","value":"4 dias"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Terça + Quinta = 2 dias por semana. O Príncipe treina 2 vezes!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro começa uma viagem em setembro e volta 3 meses depois. Em que mês ele volta?",
+          "options": [{"key":"A","value":"Outubro"},{"key":"B","value":"Novembro"},{"key":"C","value":"Dezembro"},{"key":"D","value":"Janeiro"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Setembro (9º) → Outubro (10º) → Novembro (11º) → Dezembro (12º). Ele volta em Dezembro!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada diz que o festival do reino é todo mês de julho. Julho é qual número de mês?",
+          "options": [{"key":"A","value":"5º mês"},{"key":"B","value":"6º mês"},{"key":"C","value":"7º mês"},{"key":"D","value":"8º mês"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Jan(1), Fev(2), Mar(3), Abr(4), Mai(5), Jun(6), Jul(7). Julho é o 7º mês!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O aniversário do Dragão é no mês que vem antes de dezembro. Qual mês é esse?",
+          "options": [{"key":"A","value":"Outubro"},{"key":"B","value":"Novembro"},{"key":"C","value":"Janeiro"},{"key":"D","value":"Agosto"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Antes de Dezembro vem Novembro. O Dragão faz aniversário em Novembro!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa plantou uma semente em março. A planta leva 4 meses para crescer. Em qual mês a planta estará pronta?",
+          "options": [{"key":"A","value":"Junho"},{"key":"B","value":"Julho"},{"key":"C","value":"Agosto"},{"key":"D","value":"Setembro"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Março (3) + 4 meses = Julho (7). A planta fica pronta em Julho!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe tem aula de segunda a sexta. A Fada tem aula só nos fins de semana (sábado e domingo). Quem tem mais dias de aula por semana?",
+          "options": [{"key":"A","value":"O Príncipe (5 dias)"},{"key":"B","value":"A Fada (2 dias)"},{"key":"C","value":"Os dois têm a mesma quantidade"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! O Príncipe tem 5 dias (Seg a Sex) e a Fada tem 2 (Sáb e Dom). O Príncipe tem mais aulas!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O festival do reino dura de 15 a 20 de agosto. Quantos dias dura o festival?",
+          "options": [{"key":"A","value":"4 dias"},{"key":"B","value":"5 dias"},{"key":"C","value":"6 dias"},{"key":"D","value":"7 dias"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 15, 16, 17, 18, 19, 20 = 6 dias. O festival dura 6 dias!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão hibernou de novembro até fevereiro do ano seguinte. Por quantos meses ele dormiu?",
+          "options": [{"key":"A","value":"2 meses"},{"key":"B","value":"3 meses"},{"key":"C","value":"4 meses"},{"key":"D","value":"5 meses"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! Nov → Dez → Jan → Fev = 4 meses. O Dragão dormiu 4 meses, atravessando a virada do ano!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.4.3",
+      "episode_name": "Moedas do Reino Encantado",
+      "knowledge_object": "Sistema monetário; Reconhecimento e uso de cédulas e moedas",
+      "bncc_skills": ["EF01MA18"],
+      "order": 3,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe tem 1 moeda de ouro. A moeda vale 1 peça de ouro. Quantas peças de ouro ele tem?",
+          "options": [{"key":"A","value":"0"},{"key":"B","value":"1"},{"key":"C","value":"2"},{"key":"D","value":"3"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 1 moeda de ouro = 1 peça de ouro. Simples e direto!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão tem 2 moedas de prata, cada uma valendo 5 peças. Quantas peças de prata tem o Dragão?",
+          "options": [{"key":"A","value":"5"},{"key":"B","value":"7"},{"key":"C","value":"10"},{"key":"D","value":"15"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 2 moedas × 5 = 10 peças de prata. O Dragão está rico!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa quer comprar uma poção que custa 8 peças. Ela tem 10. Quanto de troco ela vai receber?",
+          "options": [{"key":"A","value":"1 peça"},{"key":"B","value":"2 peças"},{"key":"C","value":"3 peças"},{"key":"D","value":"4 peças"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 10 - 8 = 2 peças de troco. A Bruxa recebe 2 peças de volta!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro tem moedas de 1, 2 e 5 peças. Qual moeda vale MAIS?",
+          "options": [{"key":"A","value":"Moeda de 1 peça"},{"key":"B","value":"Moeda de 2 peças"},{"key":"C","value":"Moeda de 5 peças"},{"key":"D","value":"Todas valem o mesmo"}],
+          "correct_answer": "C",
+          "feedback": "Exato! A moeda de 5 peças vale mais. 5 > 2 > 1!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada quer 3 maçãs mágicas. Cada maçã custa 2 peças. Quantas peças ela precisa?",
+          "options": [{"key":"A","value":"3 peças"},{"key":"B","value":"5 peças"},{"key":"C","value":"6 peças"},{"key":"D","value":"8 peças"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 3 × 2 = 6 peças. A Fada precisa de 6 peças para as 3 maçãs!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe tem: 1 moeda de 10 peças e 3 moedas de 1 peça. Quantas peças ele tem ao total?",
+          "options": [{"key":"A","value":"11 peças"},{"key":"B","value":"12 peças"},{"key":"C","value":"13 peças"},{"key":"D","value":"14 peças"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 10 + 1 + 1 + 1 = 13 peças. O Príncipe tem 13 peças!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão quer um livro que custa 15 peças. Ele tem 2 moedas de 5 e 4 moedas de 1. Tem dinheiro suficiente?",
+          "options": [{"key":"A","value":"Sim, ele tem exatamente 15"},{"key":"B","value":"Sim, ele tem mais de 15"},{"key":"C","value":"Não, ele tem menos de 15"},{"key":"D","value":"Não dá para calcular"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 2×5 + 4×1 = 10 + 4 = 14 peças. O Dragão tem 14, precisa de 15. Falta 1 peça!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa comprou poção por 12 peças e pagou com uma cédula de 20 peças. Qual é o troco?",
+          "options": [{"key":"A","value":"6 peças"},{"key":"B","value":"7 peças"},{"key":"C","value":"8 peças"},{"key":"D","value":"9 peças"}],
+          "correct_answer": "C",
+          "feedback": "Exato! 20 - 12 = 8 peças de troco. A Bruxa recebe 8 peças de volta!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro quer dar exatamente 7 peças ao mercador. Ele tem moedas de 5, 2 e 1. Qual combinação forma 7?",
+          "options": [{"key":"A","value":"5 + 2"},{"key":"B","value":"5 + 1 + 1"},{"key":"C","value":"2 + 2 + 2 + 1"},{"key":"D","value":"Todas as opções acima formam 7"}],
+          "correct_answer": "D",
+          "feedback": "Excelente! 5+2=7, 5+1+1=7, 2+2+2+1=7. Há várias formas de formar um valor!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada tem 3 moedas de 5 peças. Quantas peças ela tem no total?",
+          "options": [{"key":"A","value":"10 peças"},{"key":"B","value":"15 peças"},{"key":"C","value":"20 peças"},{"key":"D","value":"25 peças"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 3 × 5 = 15 peças. A Fada tem 15 peças de ouro!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe tem 20 peças. Compra uma espada por 8 e uma armadura por 7. Quantas peças sobram?",
+          "options": [{"key":"A","value":"3 peças"},{"key":"B","value":"4 peças"},{"key":"C","value":"5 peças"},{"key":"D","value":"6 peças"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 8 + 7 = 15 gastos. 20 - 15 = 5 peças sobrando!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão vendeu 4 pedras mágicas por 3 peças cada. Com o dinheiro, quer comprar um chapéu que custa 10 peças. Consegue?",
+          "options": [{"key":"A","value":"Sim, tem exatamente 10"},{"key":"B","value":"Sim, tem mais de 10, sobra 2"},{"key":"C","value":"Não, falta 2 peças"},{"key":"D","value":"Não, falta 5 peças"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 4 × 3 = 12 peças ganhas. 12 - 10 = 2 peças sobram. O Dragão consegue e ainda fica com 2!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa quer dividir igualmente 18 peças entre ela e o Cavaleiro. Quanto cada um recebe?",
+          "options": [{"key":"A","value":"7 peças cada"},{"key":"B","value":"8 peças cada"},{"key":"C","value":"9 peças cada"},{"key":"D","value":"10 peças cada"}],
+          "correct_answer": "C",
+          "feedback": "Exato! 18 ÷ 2 = 9. Cada um recebe 9 peças. Divisão justa!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro quer comprar presentes: 3 espadas (5 peças cada) e 2 escudos (4 peças cada). Quanto vai gastar ao total?",
+          "options": [{"key":"A","value":"21 peças"},{"key":"B","value":"22 peças"},{"key":"C","value":"23 peças"},{"key":"D","value":"24 peças"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! 3×5 = 15 (espadas) + 2×4 = 8 (escudos) = 23 peças no total!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada tem 25 peças. Ela quer guardar metade para o futuro. Com quanto ela pode gastar agora?",
+          "options": [{"key":"A","value":"10 peças"},{"key":"B","value":"12 peças"},{"key":"C","value":"12,5 peças"},{"key":"D","value":"Não é possível dividir 25 igualmente"}],
+          "correct_answer": "C",
+          "feedback": "Ótima reflexão! Metade de 25 = 12,5 peças. Nem sempre os valores se dividem exatamente. Você pensou além!"
+        }
+      ]
+    }
+  ]
+}

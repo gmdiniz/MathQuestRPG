@@ -1,0 +1,583 @@
+{
+  "journey_id": "1.1",
+  "journey_name": "A Aventura dos Números",
+  "thematic_unit": "Números",
+  "order": 1,
+  "episodes": [
+    {
+      "episode_id": "1.1.1",
+      "episode_name": "Os Primeiros Passos da Soma",
+      "knowledge_object": "Contagem de rotina; Reconhecimento de números (0-100)",
+      "bncc_skills": ["EF01MA01", "EF01MA02"],
+      "order": 1,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe Leo tem 3 maçãs mágicas na mochila. Qual número representa essa quantidade?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 3 maçãs = número 3. O Príncipe Leo está feliz!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada Matemágica mostrou 5 estrelas brilhantes. Qual número representa isso?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"5"},{"key":"D","value":"6"}],
+          "correct_answer": "C",
+          "feedback": "Isso mesmo! 5 estrelas = número 5. Você está aprendendo bem!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão Números carrega 7 moedas de ouro. Qual é esse número?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! O Dragão tem 7 moedas. O número é 7!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Qual número vem logo depois do 4 quando contamos?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"5"},{"key":"D","value":"6"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Depois do 4 vem o 5. Continue contando!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro tem 2 espadas. Qual número representa 2?",
+          "options": [{"key":"A","value":"1"},{"key":"B","value":"2"},{"key":"C","value":"3"},{"key":"D","value":"4"}],
+          "correct_answer": "B",
+          "feedback": "Certo! 2 espadas = número 2. O Cavaleiro está pronto para a batalha!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe contou seus soldados um a um e chegou ao número 12. Qual é esse número?",
+          "options": [{"key":"A","value":"10"},{"key":"B","value":"11"},{"key":"C","value":"12"},{"key":"D","value":"13"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 12 soldados. Você sabe contar até 12!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "fill_in",
+          "statement": "A Bruxa da Soma tem 8 poções na prateleira. Complete: ela tem ___ poções.",
+          "options": [],
+          "correct_answer": "8",
+          "feedback": "Perfeito! São 8 poções. A Bruxa está orgulhosa de você!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Qual número é MAIOR: 9 ou 6?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"9"},{"key":"C","value":"São iguais"},{"key":"D","value":"Não sei"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 9 é maior que 6. Quanto mais à frente na contagem, maior é o número!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "ordering",
+          "statement": "O Dragão misturou os números. Coloque-os em ordem do MENOR para o MAIOR: 7, 3, 1, 5",
+          "options": [{"key":"A","value":"1, 3, 5, 7"},{"key":"B","value":"7, 5, 3, 1"},{"key":"C","value":"3, 1, 7, 5"},{"key":"D","value":"5, 7, 1, 3"}],
+          "correct_answer": "A",
+          "feedback": "Ótimo! A ordem correta é 1, 3, 5, 7. Do menor para o maior!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O castelo tem 15 janelas. Que número é 15?",
+          "options": [{"key":"A","value":"13"},{"key":"B","value":"14"},{"key":"C","value":"15"},{"key":"D","value":"16"}],
+          "correct_answer": "C",
+          "feedback": "Isso mesmo! O castelo tem 15 janelas. Número 15!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Qual número fica ENTRE o 8 e o 10 na contagem?",
+          "options": [{"key":"A","value":"7"},{"key":"B","value":"9"},{"key":"C","value":"11"},{"key":"D","value":"12"}],
+          "correct_answer": "B",
+          "feedback": "Perfeito! 8, 9, 10. O 9 fica entre o 8 e o 10!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada contou 18 cristais no tesouro. Qual destes é o número 18?",
+          "options": [{"key":"A","value":"8"},{"key":"B","value":"16"},{"key":"C","value":"18"},{"key":"D","value":"81"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 18 cristais = número 18. Não confunda com 8 ou 81!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe encontrou vários usos de números. Qual NÃO usa número para contar quantidade?",
+          "options": [{"key":"A","value":"5 maçãs"},{"key":"B","value":"Número da porta: 7"},{"key":"C","value":"12 soldados"},{"key":"D","value":"3 dragões"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! O número da porta 7 é um código/identificador, não conta quantidade. Números podem ser usados de formas diferentes!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "fill_in",
+          "statement": "O portão do castelo tem o número vinte. Escreva esse número em algarismo: ___",
+          "options": [],
+          "correct_answer": "20",
+          "feedback": "Excelente! Vinte = 20. Você já sabe escrever números grandes!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada tem 9 gemas e o Príncipe tem 11 gemas. Quem tem MAIS gemas?",
+          "options": [{"key":"A","value":"A Fada, com 9"},{"key":"B","value":"O Príncipe, com 11"},{"key":"C","value":"Têm a mesma quantidade"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 11 é maior que 9, então o Príncipe tem mais gemas. Parabéns!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.1.2",
+      "episode_name": "Contagem Regressiva do Tesouro",
+      "knowledge_object": "Contagem ascendente e descendente; Estimativa e comparação de quantidades",
+      "bncc_skills": ["EF01MA03"],
+      "order": 2,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada mostra dois grupos de estrelas: Grupo A tem 4 estrelas e Grupo B tem 8. Qual tem MAIS?",
+          "options": [{"key":"A","value":"Grupo A (4 estrelas)"},{"key":"B","value":"Grupo B (8 estrelas)"},{"key":"C","value":"São iguais"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 8 é mais que 4. O Grupo B tem mais estrelas!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe tem 6 moedas e o Cavaleiro tem 3. Quem tem MENOS?",
+          "options": [{"key":"A","value":"O Príncipe, com 6"},{"key":"B","value":"O Cavaleiro, com 3"},{"key":"C","value":"Os dois têm a mesma quantidade"},{"key":"D","value":"Nenhum dos dois"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 3 é menos que 6. O Cavaleiro tem menos moedas!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa tem 5 maçãs vermelhas e 5 maçãs verdes. Os dois grupos têm a MESMA quantidade?",
+          "options": [{"key":"A","value":"Sim, os dois têm 5"},{"key":"B","value":"Não, um tem mais"},{"key":"C","value":"O vermelho tem mais"},{"key":"D","value":"O verde tem mais"}],
+          "correct_answer": "A",
+          "feedback": "Exato! 5 e 5 são iguais. Os dois grupos têm a mesma quantidade!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão mostrou 2 baús: um com 7 pedras e outro com 4. Qual baú tem menos pedras?",
+          "options": [{"key":"A","value":"O baú com 7"},{"key":"B","value":"O baú com 4"},{"key":"C","value":"Os dois têm o mesmo"},{"key":"D","value":"Impossível dizer"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 4 é menor que 7. O segundo baú tem menos pedras!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Qual número é MAIOR: 3 ou 7?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"7"},{"key":"C","value":"São iguais"},{"key":"D","value":"Não sei"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 7 é maior que 3. Na contagem, o 7 vem depois do 3!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe tem um saco com cerca de 12 pedras e o Dragão tem um saco com cerca de 18. Quem tem MAIS?",
+          "options": [{"key":"A","value":"O Príncipe (≈12)"},{"key":"B","value":"O Dragão (≈18)"},{"key":"C","value":"Os dois têm o mesmo"},{"key":"D","value":"Não dá para saber sem contar"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 18 é maior que 12. O Dragão tem mais pedras!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada juntou dois grupos com aproximadamente 10 flores cada. Os grupos têm quantidades…",
+          "options": [{"key":"A","value":"Muito diferentes"},{"key":"B","value":"Aproximadamente iguais"},{"key":"C","value":"Um tem o dobro do outro"},{"key":"D","value":"Impossível comparar"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Dois grupos de 10 são aproximadamente iguais. Você sabe estimar!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "ordering",
+          "statement": "O Cavaleiro encontrou 3 grupos de tesouros: 4 rubis, 12 esmeraldas, 7 safiras. Coloque em ordem crescente:",
+          "options": [{"key":"A","value":"4, 7, 12"},{"key":"B","value":"12, 7, 4"},{"key":"C","value":"7, 4, 12"},{"key":"D","value":"4, 12, 7"}],
+          "correct_answer": "A",
+          "feedback": "Perfeito! Do menor para o maior: 4, 7, 12. Ótima ordenação!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Dois grupos de moedas: Grupo A tem 16 e Grupo B tem 9. Qual é maior?",
+          "options": [{"key":"A","value":"Grupo A (16)"},{"key":"B","value":"Grupo B (9)"},{"key":"C","value":"São iguais"},{"key":"D","value":"Não sei"}],
+          "correct_answer": "A",
+          "feedback": "Correto! 16 é maior que 9. O Grupo A tem mais moedas!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "fill_in",
+          "statement": "Grupo A tem 8 gemas e Grupo B tem 14. O Grupo ___ tem mais gemas.",
+          "options": [],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! 14 é maior que 8. O Grupo B tem mais gemas!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Sem contar um a um: a Bruxa tem muitas maçãs (cerca de 15) e o Cavaleiro tem poucas (cerca de 8). Quem tem mais?",
+          "options": [{"key":"A","value":"A Bruxa"},{"key":"B","value":"O Cavaleiro"},{"key":"C","value":"Os dois têm igual"},{"key":"D","value":"Preciso contar para saber"}],
+          "correct_answer": "A",
+          "feedback": "Correto! Mesmo sem contar um a um, 15 é mais que 8. A Bruxa tem mais maçãs!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe tem cerca de 20 moedas e a Fada tem cerca de 12. Qual afirmação é VERDADEIRA?",
+          "options": [{"key":"A","value":"Os dois têm aproximadamente a mesma quantidade"},{"key":"B","value":"A Fada tem mais"},{"key":"C","value":"O Príncipe tem mais"},{"key":"D","value":"Não consigo comparar"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 20 é maior que 12. O Príncipe tem mais moedas. Você sabe comparar!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe tem 'um pouco mais que 10' estrelas e a Fada tem 'quase 20'. Quem provavelmente tem mais?",
+          "options": [{"key":"A","value":"O Príncipe"},{"key":"B","value":"A Fada"},{"key":"C","value":"Os dois têm igual"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "'Quase 20' é mais que 'um pouco mais que 10'. A Fada tem mais estrelas! Você sabe raciocinar com estimativas!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "ordering",
+          "statement": "Coloque estes grupos em ordem DECRESCENTE (do maior para o menor): 11, 5, 17, 8",
+          "options": [{"key":"A","value":"5, 8, 11, 17"},{"key":"B","value":"17, 11, 8, 5"},{"key":"C","value":"17, 8, 11, 5"},{"key":"D","value":"11, 17, 5, 8"}],
+          "correct_answer": "B",
+          "feedback": "Perfeito! Do maior para o menor: 17, 11, 8, 5. Você domina a ordenação decrescente!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro viu cerca de 15 dragões de manhã e cerca de 8 à tarde. Em qual período havia MAIS dragões?",
+          "options": [{"key":"A","value":"De manhã"},{"key":"B","value":"À tarde"},{"key":"C","value":"Nos dois períodos havia a mesma quantidade"},{"key":"D","value":"Não é possível saber"}],
+          "correct_answer": "A",
+          "feedback": "Correto! 15 é maior que 8. De manhã havia mais dragões. Você sabe comparar!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.1.3",
+      "episode_name": "Construindo a Reta Mágica",
+      "knowledge_object": "Reta numérica; Fatos básicos de adição e subtração",
+      "bncc_skills": ["EF01MA05", "EF01MA06"],
+      "order": 3,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Na reta mágica do reino, o Príncipe está no número 3. Qual número vem logo depois?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Depois do 3 vem o 4. A reta numérica segue em ordem crescente!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada está no número 7 na reta mágica. Qual número vem ANTES do 7?",
+          "options": [{"key":"A","value":"5"},{"key":"B","value":"6"},{"key":"C","value":"7"},{"key":"D","value":"8"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Antes do 7 vem o 6. O 6 é o vizinho anterior do 7!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão usou a reta para calcular: 2 + 3 = ?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! 2 + 3 = 5. Na reta, você anda 3 passos a partir do 2 e chega no 5!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro usou a reta para calcular: 5 - 2 = ?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 5 - 2 = 3. Na reta, você anda 2 passos para trás a partir do 5 e chega no 3!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Na reta mágica: 1, 2, 3, 4, 5, 6, 7, 8... O número 8 está em qual posição?",
+          "options": [{"key":"A","value":"6ª posição"},{"key":"B","value":"7ª posição"},{"key":"C","value":"8ª posição"},{"key":"D","value":"9ª posição"}],
+          "correct_answer": "C",
+          "feedback": "Certo! O 8 está na 8ª posição da reta (contando a partir do 1)!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa calculou: 4 + 4 = ?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Perfeito! 4 + 4 = 8. O dobro de 4 é 8!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe calculou na reta: 10 - 3 = ?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"13"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 10 - 3 = 7. Andando 3 casas para trás a partir do 10 chegamos ao 7!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "fill_in",
+          "statement": "A Fada apagou um número da reta: 1, 2, ___, 4, 5. Qual número está faltando?",
+          "options": [],
+          "correct_answer": "3",
+          "feedback": "Isso mesmo! O número 3 está faltando na reta. 1, 2, 3, 4, 5!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão somou: 6 + 2 = ?",
+          "options": [{"key":"A","value":"7"},{"key":"B","value":"8"},{"key":"C","value":"9"},{"key":"D","value":"10"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 6 + 2 = 8. Dois passos à frente do 6 é o 8!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro subtraiu: 9 - 5 = ?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"5"},{"key":"D","value":"6"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 9 - 5 = 4. Cinco passos para trás a partir do 9 chegamos ao 4!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "ordering",
+          "statement": "A Fada misturou estes números. Coloque-os na reta numérica em ordem certa: 2, 8, 5, 1",
+          "options": [{"key":"A","value":"1, 2, 5, 8"},{"key":"B","value":"8, 5, 2, 1"},{"key":"C","value":"2, 5, 1, 8"},{"key":"D","value":"1, 5, 2, 8"}],
+          "correct_answer": "A",
+          "feedback": "Ótimo! Na reta: 1, 2, 5, 8. Do menor para o maior!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa calculou: 7 + 5 = ?",
+          "options": [{"key":"A","value":"11"},{"key":"B","value":"12"},{"key":"C","value":"13"},{"key":"D","value":"14"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 7 + 5 = 12. Você já sabe somar com passagem de dezena!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe calculou na reta mágica: 14 - 6 = ?",
+          "options": [{"key":"A","value":"7"},{"key":"B","value":"8"},{"key":"C","value":"9"},{"key":"D","value":"10"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! 14 - 6 = 8. Você sabe subtrair com passagem de dezena!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "fill_in",
+          "statement": "A Fada escondeu um número: 8 + ___ = 15. Qual é o número misterioso?",
+          "options": [],
+          "correct_answer": "7",
+          "feedback": "Muito bem! 8 + 7 = 15. Você sabe encontrar a parcela que falta!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe Leo está na posição 3 da reta mágica e quer chegar à posição 9. Quantos passos ele precisa dar?",
+          "options": [{"key":"A","value":"5 passos"},{"key":"B","value":"6 passos"},{"key":"C","value":"7 passos"},{"key":"D","value":"9 passos"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 9 - 3 = 6. O Príncipe precisa de 6 passos para chegar ao 9!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.1.4",
+      "episode_name": "A Decomposição do Cristal",
+      "knowledge_object": "Composição e decomposição de números de até duas ordens",
+      "bncc_skills": ["EF01MA07"],
+      "order": 4,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe tem um cristal com valor 6. Ele pode dividir em 5 + ___. Qual número completa?",
+          "options": [{"key":"A","value":"0"},{"key":"B","value":"1"},{"key":"C","value":"2"},{"key":"D","value":"3"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 5 + 1 = 6. O cristal 6 pode ser dividido em 5 e 1!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão mostrou que 7 = 4 + ___. Qual é o número que falta?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! 4 + 3 = 7. O cristal 7 pode ser dividido em 4 e 3!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa quer decompor o cristal 6: 3 + ___ = 6. O que vai no espaço?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 3 + 3 = 6. Os dois lados têm o mesmo valor!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada decompôs o cristal 8: 5 + ___ = 8. Qual número falta?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 5 + 3 = 8. O cristal 8 pode ser dividido em 5 e 3!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Quais partes podem formar o cristal 10?",
+          "options": [{"key":"A","value":"6 + 3"},{"key":"B","value":"7 + 3"},{"key":"C","value":"8 + 3"},{"key":"D","value":"9 + 3"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 7 + 3 = 10. O cristal 10 pode ser feito com 7 e 3!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro decompôs o cristal 12: 10 + ___ = 12. Qual número falta?",
+          "options": [{"key":"A","value":"1"},{"key":"B","value":"2"},{"key":"C","value":"3"},{"key":"D","value":"4"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 10 + 2 = 12. O cristal 12 tem uma dezena e duas unidades!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "fill_in",
+          "statement": "O Príncipe quer decompor o cristal 15: ___ + 5 = 15. Que número vai no espaço?",
+          "options": [],
+          "correct_answer": "10",
+          "feedback": "Excelente! 10 + 5 = 15. O cristal 15 tem uma dezena e cinco unidades!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão pode decompor o cristal 9 de várias formas. Qual dessas É uma decomposição correta de 9?",
+          "options": [{"key":"A","value":"4 + 4"},{"key":"B","value":"5 + 3"},{"key":"C","value":"6 + 3"},{"key":"D","value":"7 + 3"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 6 + 3 = 9. Há várias formas de decompor o 9!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa decompôs: 9 = 6 + ___. O que vai no espaço?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 9 = 6 + 3. O cristal 9 se divide em 6 e 3!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O cristal 18 brilha forte. 18 = 10 + ___. Qual número completa?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 10 + 8 = 18. O cristal 18 tem uma dezena e oito unidades!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "fill_in",
+          "statement": "A Fada escondeu um número: ___ + 4 = 11. Qual é o número secreto?",
+          "options": [],
+          "correct_answer": "7",
+          "feedback": "Isso mesmo! 7 + 4 = 11. Você sabe decompor o 11 como 7 + 4!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe decompôs o cristal 17 em 3 partes: 10 + ___ + 2 = 17. Que número falta?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"5"},{"key":"D","value":"6"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 10 + 5 + 2 = 17. O cristal pode ser dividido em mais de duas partes!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "Quais três partes juntas formam o cristal 15?",
+          "options": [{"key":"A","value":"5 + 5 + 6"},{"key":"B","value":"10 + 3 + 2"},{"key":"C","value":"7 + 5 + 4"},{"key":"D","value":"8 + 4 + 4"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 10 + 3 + 2 = 15. Você sabe decompor em 3 partes!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "fill_in",
+          "statement": "A Bruxa decompôs o cristal: 13 = 8 + ___. Qual número falta?",
+          "options": [],
+          "correct_answer": "5",
+          "feedback": "Excelente! 8 + 5 = 13. Você conhece bem as decomposições!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe tem 16 moedas. Ele guarda 10 num bolso. Quantas ficam no outro bolso?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 16 = 10 + 6. Ficam 6 moedas no outro bolso. Você sabe decompor na prática!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.1.5",
+      "episode_name": "Problemas da Floresta Encantada",
+      "knowledge_object": "Problemas de adição e subtração (juntar, acrescentar, separar, retirar)",
+      "bncc_skills": ["EF01MA08"],
+      "order": 5,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe tinha 3 maçãs mágicas. A Fada deu mais 2. Com quantas maçãs o Príncipe ficou?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 3 + 2 = 5. O Príncipe ficou com 5 maçãs. Juntar = adição!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada tinha 7 flores coloridas. Ela deu 3 para o Dragão. Com quantas flores a Fada ficou?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"5"},{"key":"D","value":"6"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! 7 - 3 = 4. Dar flores é retirar. A Fada ficou com 4 flores!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro juntou 4 espadas com 3 escudos na sala do tesouro. Quantos itens ao todo?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 4 + 3 = 7. Juntar espadas e escudos é uma adição!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão tinha 9 ovos. Durante a noite, 2 quebraram. Com quantos ovos o Dragão ficou?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! 9 - 2 = 7. Ovos que quebram são retirados. O Dragão ficou com 7!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa acrescentou 5 poções novas às 4 que já tinha. Quantas poções tem agora?",
+          "options": [{"key":"A","value":"8"},{"key":"B","value":"9"},{"key":"C","value":"10"},{"key":"D","value":"11"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 4 + 5 = 9. Acrescentar é uma adição. A Bruxa tem 9 poções!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe tinha 8 soldados. Chegaram mais 6 do reino vizinho. Quantos soldados tem agora?",
+          "options": [{"key":"A","value":"12"},{"key":"B","value":"13"},{"key":"C","value":"14"},{"key":"D","value":"15"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 8 + 6 = 14. O exército cresceu para 14 soldados!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada separou 15 pedras mágicas em dois grupos. Um grupo tem 8 pedras. Quantas tem o outro grupo?",
+          "options": [{"key":"A","value":"5"},{"key":"B","value":"6"},{"key":"C","value":"7"},{"key":"D","value":"8"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 15 - 8 = 7. Separar = subtração. O segundo grupo tem 7 pedras!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro retirou 7 moedas de um baú que tinha 13. Quantas moedas ficaram no baú?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "C",
+          "feedback": "Isso mesmo! 13 - 7 = 6. Retirar do baú é subtração. Ficaram 6 moedas!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "fill_in",
+          "statement": "O Dragão viu 12 pássaros. Cinco foram embora. Ficaram ___ pássaros.",
+          "options": [],
+          "correct_answer": "7",
+          "feedback": "Correto! 12 - 5 = 7. Pássaros que partem são subtraídos. Ficaram 7!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa juntou dois grupos de cristais: 9 e 7. Quantos cristais ao todo?",
+          "options": [{"key":"A","value":"14"},{"key":"B","value":"15"},{"key":"C","value":"16"},{"key":"D","value":"17"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 9 + 7 = 16. A Bruxa tem 16 cristais ao todo!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Havia 18 aventureiros no castelo. Saíram 9 para explorar. Quantos ficaram?",
+          "options": [{"key":"A","value":"7"},{"key":"B","value":"8"},{"key":"C","value":"9"},{"key":"D","value":"10"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 18 - 9 = 9. Metade saiu e metade ficou. São 9 aventureiros!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe coletou 12 cristais de manhã e 8 à tarde. Depois vendeu 5 ao mercador. Com quantos cristais ficou?",
+          "options": [{"key":"A","value":"13"},{"key":"B","value":"14"},{"key":"C","value":"15"},{"key":"D","value":"16"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! 12 + 8 = 20 e 20 - 5 = 15. Problema com duas operações! O Príncipe ficou com 15 cristais!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada tinha 20 estrelas. Deu 8 ao Príncipe e 4 ao Cavaleiro. Com quantas estrelas a Fada ficou?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 8 + 4 = 12 dadas. 20 - 12 = 8. A Fada ficou com 8 estrelas!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "fill_in",
+          "statement": "O Dragão tinha algumas moedas. Ganhou 7 e ficou com 15. Com quantas moedas ele começou? ___",
+          "options": [],
+          "correct_answer": "8",
+          "feedback": "Excelente! 15 - 7 = 8. O Dragão começou com 8 moedas. Você sabe pensar ao contrário!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro começou com 10 moedas. Ganhou 6 no torneio e gastou 4 na taverna. Quantas moedas ele tem agora?",
+          "options": [{"key":"A","value":"10"},{"key":"B","value":"11"},{"key":"C","value":"12"},{"key":"D","value":"13"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 10 + 6 = 16 e 16 - 4 = 12. Você resolveu um problema com duas etapas!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "journey_id": "1.3",
+  "journey_name": "Formas e Espaços",
+  "thematic_unit": "Geometria",
+  "order": 3,
+  "episodes": [
+    {
+      "episode_id": "1.3.1",
+      "episode_name": "Localização no Mapa do Reino",
+      "knowledge_object": "Localização de objetos no espaço; Referenciais: direita, esquerda, em frente, atrás",
+      "bncc_skills": ["EF01MA11", "EF01MA12"],
+      "order": 1,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe Leo está de frente para o castelo. O jardim está do lado direito dele. Onde fica o jardim?",
+          "options": [{"key":"A","value":"À esquerda do Príncipe"},{"key":"B","value":"À direita do Príncipe"},{"key":"C","value":"Atrás do Príncipe"},{"key":"D","value":"Em frente ao Príncipe"}],
+          "correct_answer": "B",
+          "feedback": "Correto! O jardim está à direita do Príncipe. Você sabe identificar direções!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada está em frente à árvore mágica. O dragão está atrás dela. Onde está o Dragão?",
+          "options": [{"key":"A","value":"Em frente à Fada"},{"key":"B","value":"Ao lado da Fada"},{"key":"C","value":"Atrás da Fada"},{"key":"D","value":"Acima da Fada"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! O Dragão está atrás da Fada. Você entende posições no espaço!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro está no centro da praça. A fonte está à sua esquerda. Em qual lado fica a fonte?",
+          "options": [{"key":"A","value":"À direita do Cavaleiro"},{"key":"B","value":"À esquerda do Cavaleiro"},{"key":"C","value":"Em frente ao Cavaleiro"},{"key":"D","value":"Atrás do Cavaleiro"}],
+          "correct_answer": "B",
+          "feedback": "Correto! A fonte está à esquerda do Cavaleiro. Bravo!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe vira para o norte. Em frente a ele há uma montanha. Onde está a montanha?",
+          "options": [{"key":"A","value":"Atrás do Príncipe"},{"key":"B","value":"Ao norte, em frente ao Príncipe"},{"key":"C","value":"À esquerda do Príncipe"},{"key":"D","value":"À direita do Príncipe"}],
+          "correct_answer": "B",
+          "feedback": "Exato! A montanha está em frente ao Príncipe, ao norte. Em frente = na direção que olhamos!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa está entre o Príncipe e o Dragão. O Príncipe está à esquerda da Bruxa. Onde está o Dragão?",
+          "options": [{"key":"A","value":"À esquerda da Bruxa"},{"key":"B","value":"À direita da Bruxa"},{"key":"C","value":"Atrás da Bruxa"},{"key":"D","value":"Em frente à Bruxa"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Se o Príncipe está à esquerda e a Bruxa está entre eles, o Dragão está à direita!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "No mapa do reino: O castelo está ao norte. O Príncipe está de frente para o castelo. Onde está o rio que fica atrás do Príncipe?",
+          "options": [{"key":"A","value":"Ao norte"},{"key":"B","value":"Ao sul"},{"key":"C","value":"A leste"},{"key":"D","value":"A oeste"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Se o Príncipe olha para o norte (castelo), o que está atrás dele está ao sul!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada está na esquina. Ela vira à direita e anda 3 passos. Depois vira à esquerda. Qual direção ela está indo agora?",
+          "options": [{"key":"A","value":"Mesma direção de antes de virar à direita"},{"key":"B","value":"Direção oposta ao início"},{"key":"C","value":"Ainda à direita"},{"key":"D","value":"Não é possível saber"}],
+          "correct_answer": "A",
+          "feedback": "Correto! Direita e depois esquerda te trazem de volta à direção original!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro está de frente para o leste. O Dragão está à direita do Cavaleiro. Em qual direção está o Dragão?",
+          "options": [{"key":"A","value":"Norte"},{"key":"B","value":"Sul"},{"key":"C","value":"Leste"},{"key":"D","value":"Oeste"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Se está de frente para o leste, à sua direita está o sul!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O tesouro está à direita da árvore. O Príncipe está à esquerda da árvore. O tesouro está em qual posição em relação ao Príncipe?",
+          "options": [{"key":"A","value":"À esquerda do Príncipe"},{"key":"B","value":"À direita do Príncipe"},{"key":"C","value":"Em frente ao Príncipe"},{"key":"D","value":"Atrás do Príncipe"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Esquerda e direita da mesma referência estão em lados opostos. O tesouro está à direita do Príncipe!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "No mapa: castelo (norte), floresta (sul), rio (leste), montanha (oeste). O que está à esquerda de quem olha para o norte?",
+          "options": [{"key":"A","value":"Castelo"},{"key":"B","value":"Floresta"},{"key":"C","value":"Rio"},{"key":"D","value":"Montanha"}],
+          "correct_answer": "D",
+          "feedback": "Correto! Olhando para o norte, à esquerda fica o oeste. A montanha está a oeste!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada descreve: 'O dragão está em frente a mim e a árvore está atrás do dragão.' A árvore está em qual posição para a Fada?",
+          "options": [{"key":"A","value":"Atrás da Fada"},{"key":"B","value":"À esquerda da Fada"},{"key":"C","value":"Em frente à Fada (além do Dragão)"},{"key":"D","value":"À direita da Fada"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Fada → Dragão → Árvore. A árvore está em frente à Fada, além do Dragão!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe diz: 'Do meu ponto de vista, o castelo está à minha direita.' O Cavaleiro está de frente para o Príncipe. Para o Cavaleiro, o castelo está em qual direção?",
+          "options": [{"key":"A","value":"À direita do Cavaleiro"},{"key":"B","value":"À esquerda do Cavaleiro"},{"key":"C","value":"Em frente ao Cavaleiro"},{"key":"D","value":"Atrás do Cavaleiro"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! Quando duas pessoas estão de frente, a direita de um é a esquerda do outro. O castelo está à esquerda do Cavaleiro!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa deu estas instruções: 'Ande 2 passos em frente, vire à direita, ande 3 passos.' O Príncipe seguiu. Ele está mais próximo de qual lado de onde começou?",
+          "options": [{"key":"A","value":"Em frente e à esquerda"},{"key":"B","value":"Em frente e à direita"},{"key":"C","value":"Atrás e à direita"},{"key":"D","value":"No mesmo ponto"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 2 para frente + virar à direita + 3 passos = em frente e à direita do início!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "No mapa do reino, o Dragão mora a norte do Príncipe. A Fada mora a leste do Dragão. Em qual posição está a Fada em relação ao Príncipe?",
+          "options": [{"key":"A","value":"A noroeste"},{"key":"B","value":"A nordeste"},{"key":"C","value":"A sudeste"},{"key":"D","value":"A sudoeste"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Norte do Príncipe + Leste do Dragão = Nordeste do Príncipe. Você lê mapas!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada está atrás do Cavaleiro. O Príncipe está à direita do Cavaleiro. O Dragão está em frente ao Cavaleiro. Quem está mais longe em relação ao Príncipe?",
+          "options": [{"key":"A","value":"A Fada"},{"key":"B","value":"O Dragão"},{"key":"C","value":"São equidistantes"},{"key":"D","value":"Não dá para saber sem medidas"}],
+          "correct_answer": "D",
+          "feedback": "Ótima reflexão! Sem saber as distâncias, não dá para comparar. Você pensou criticamente!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.3.2",
+      "episode_name": "Figuras Geométricas Mágicas",
+      "knowledge_object": "Figuras planas: círculo, quadrado, retângulo, triângulo",
+      "bncc_skills": ["EF01MA13"],
+      "order": 2,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O escudo do Príncipe tem a forma de um quadrado. Quantos lados tem um quadrado?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "C",
+          "feedback": "Correto! O quadrado tem 4 lados iguais. O escudo do Príncipe é um quadrado!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A moeda mágica do reino tem a forma redonda, sem cantos. Como se chama essa figura?",
+          "options": [{"key":"A","value":"Quadrado"},{"key":"B","value":"Triângulo"},{"key":"C","value":"Círculo"},{"key":"D","value":"Retângulo"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! A moeda redonda é um círculo. O círculo não tem cantos!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A bandeira do reino tem forma de triângulo. Quantos lados tem um triângulo?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "B",
+          "feedback": "Exato! O triângulo tem 3 lados. A bandeira do reino é triangular!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A janela do castelo é mais longa que larga. Como se chama essa figura de 4 lados que não é quadrada?",
+          "options": [{"key":"A","value":"Quadrado"},{"key":"B","value":"Triângulo"},{"key":"C","value":"Círculo"},{"key":"D","value":"Retângulo"}],
+          "correct_answer": "D",
+          "feedback": "Correto! A janela é um retângulo. Tem 4 lados, mas os lados não são todos iguais!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão tem 3 escamas com formatos diferentes. Qual delas é um círculo?",
+          "options": [{"key":"A","value":"A escama com 4 cantos"},{"key":"B","value":"A escama redonda"},{"key":"C","value":"A escama com 3 pontas"},{"key":"D","value":"A escama longa e fina"}],
+          "correct_answer": "B",
+          "feedback": "Isso mesmo! A escama redonda é o círculo. Redondo = sem cantos!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro tem uma espada com cabo quadrado. O quadrado tem todos os lados...",
+          "options": [{"key":"A","value":"Diferentes"},{"key":"B","value":"Iguais"},{"key":"C","value":"Dois iguais e dois diferentes"},{"key":"D","value":"Nenhum igual"}],
+          "correct_answer": "B",
+          "feedback": "Correto! O quadrado tem os 4 lados iguais. Por isso é especial!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa tem dois tipos de janela: uma quadrada e uma retangular. Qual a diferença entre elas?",
+          "options": [{"key":"A","value":"O quadrado tem mais lados"},{"key":"B","value":"O retângulo tem mais lados"},{"key":"C","value":"No quadrado todos os lados são iguais; no retângulo não"},{"key":"D","value":"O retângulo é sempre redondo"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Quadrado: 4 lados iguais. Retângulo: 4 lados, mas nem todos iguais!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe está olhando para a face de um cubo (caixinha). A face que ele vê tem forma de...",
+          "options": [{"key":"A","value":"Círculo"},{"key":"B","value":"Triângulo"},{"key":"C","value":"Quadrado"},{"key":"D","value":"Retângulo"}],
+          "correct_answer": "C",
+          "feedback": "Correto! A face de um cubo é quadrada. Sólidos geométricos têm faces planas!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada coletou formas: 3 círculos, 2 triângulos e 4 quadrados. Quantas formas têm CANTOS?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"6"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Triângulos (2) + Quadrados (4) = 6 formas com cantos. Círculos não têm cantos!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão empilhou caixas de pizza (cilindros). A base da caixa de pizza tem forma de...",
+          "options": [{"key":"A","value":"Triângulo"},{"key":"B","value":"Quadrado"},{"key":"C","value":"Círculo"},{"key":"D","value":"Retângulo"}],
+          "correct_answer": "C",
+          "feedback": "Correto! A base de um cilindro é um círculo. Pizza redonda, caixa redonda!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa tem uma figura com 3 lados e 3 cantos. Como se chama?",
+          "options": [{"key":"A","value":"Quadrado"},{"key":"B","value":"Retângulo"},{"key":"C","value":"Triângulo"},{"key":"D","value":"Círculo"}],
+          "correct_answer": "C",
+          "feedback": "Exato! 3 lados + 3 cantos = triângulo. A Bruxa adora triângulos em seu chapéu!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe vê um retângulo. Ele sabe que um quadrado também é um tipo de retângulo. Isso é verdadeiro?",
+          "options": [{"key":"A","value":"Sim, porque o quadrado tem 4 lados e 4 ângulos retos"},{"key":"B","value":"Não, quadrado e retângulo são figuras totalmente diferentes"},{"key":"C","value":"Sim, mas só se o quadrado for pequeno"},{"key":"D","value":"Não, o quadrado tem 3 lados"}],
+          "correct_answer": "A",
+          "feedback": "Excelente! Um quadrado é um retângulo especial onde todos os lados são iguais. Você pensou profundamente!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada tem figuras: quadrado, retângulo, triângulo, círculo. Ela quer escolher as que têm MAIS DE 3 lados. Quais ela escolhe?",
+          "options": [{"key":"A","value":"Apenas o triângulo"},{"key":"B","value":"Quadrado e retângulo"},{"key":"C","value":"Círculo e triângulo"},{"key":"D","value":"Todas as figuras"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Quadrado (4 lados) e retângulo (4 lados) têm mais de 3 lados. Triângulo tem 3 e círculo não tem lados!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão olha para o topo de uma pirâmide. A base da pirâmide tem forma de...",
+          "options": [{"key":"A","value":"Círculo"},{"key":"B","value":"Quadrado"},{"key":"C","value":"Triângulo"},{"key":"D","value":"Retângulo"}],
+          "correct_answer": "B",
+          "feedback": "Correto! A base de uma pirâmide quadrangular é um quadrado. E as faces laterais são triângulos!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro cortou um triângulo ao meio, de ponta à base. O que ele obteve?",
+          "options": [{"key":"A","value":"Dois triângulos menores"},{"key":"B","value":"Um quadrado e um retângulo"},{"key":"C","value":"Dois círculos"},{"key":"D","value":"Dois retângulos"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! Cortando um triângulo do vértice à base, você obtém dois triângulos menores. Figuras dentro de figuras!"
+        }
+      ]
+    }
+  ]
+}

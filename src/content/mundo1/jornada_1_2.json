@@ -1,0 +1,238 @@
+{
+  "journey_id": "1.2",
+  "journey_name": "Os Padrões Secretos",
+  "thematic_unit": "Álgebra",
+  "order": 2,
+  "episodes": [
+    {
+      "episode_id": "1.2.1",
+      "episode_name": "Padrões das Flores Mágicas",
+      "knowledge_object": "Padrões figurais e numéricos; Organização e ordenação por características",
+      "bncc_skills": ["EF01MA09"],
+      "order": 1,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada plantou flores na seguinte ordem: 🌸🌼🌸🌼🌸___. Qual flor vem a seguir?",
+          "options": [{"key":"A","value":"🌸 (rosa)"},{"key":"B","value":"🌼 (amarela)"},{"key":"C","value":"🌺 (vermelha)"},{"key":"D","value":"🌻 (girassol)"}],
+          "correct_answer": "B",
+          "feedback": "Correto! O padrão é rosa, amarela, rosa, amarela... A próxima é amarela!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão organizou moedas: 🔵🔴🔵🔴🔵___. O que vem depois?",
+          "options": [{"key":"A","value":"🔵 (azul)"},{"key":"B","value":"🔴 (vermelha)"},{"key":"C","value":"🟡 (amarela)"},{"key":"D","value":"🟢 (verde)"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! O padrão é azul, vermelha, azul, vermelha... A próxima é vermelha!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe organizou seus soldados por altura: alto, baixo, alto, baixo, alto, ___. Qual vem a seguir?",
+          "options": [{"key":"A","value":"Alto"},{"key":"B","value":"Baixo"},{"key":"C","value":"Médio"},{"key":"D","value":"Muito alto"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Alto, baixo, alto, baixo... O padrão repete. O próximo é baixo!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa colocou poções em ordem de tamanho: pequena, grande, pequena, grande, ___. O que vem?",
+          "options": [{"key":"A","value":"Pequena"},{"key":"B","value":"Grande"},{"key":"C","value":"Média"},{"key":"D","value":"Enorme"}],
+          "correct_answer": "A",
+          "feedback": "Exato! Pequena, grande, pequena, grande... A próxima é pequena!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro arrumou escudos: redondo, quadrado, redondo, quadrado, redondo, ___.",
+          "options": [{"key":"A","value":"Redondo"},{"key":"B","value":"Quadrado"},{"key":"C","value":"Triangular"},{"key":"D","value":"Oval"}],
+          "correct_answer": "B",
+          "feedback": "Correto! O padrão repete: redondo, quadrado. O próximo é quadrado!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada criou um padrão com 3 elementos: ⭐🌙☀️⭐🌙☀️⭐___. O que vem a seguir?",
+          "options": [{"key":"A","value":"⭐ (estrela)"},{"key":"B","value":"🌙 (lua)"},{"key":"C","value":"☀️ (sol)"},{"key":"D","value":"🌟 (estrela brilhante)"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! O padrão é estrela, lua, sol e repete. Depois da estrela vem a lua!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão organizou gemas por cor: vermelho, azul, verde, vermelho, azul, ___.",
+          "options": [{"key":"A","value":"Vermelho"},{"key":"B","value":"Azul"},{"key":"C","value":"Verde"},{"key":"D","value":"Amarelo"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Vermelho, azul, verde — padrão de 3 cores. A próxima é verde!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe ordenou suas maçãs: 1 pequena, 2 médias, 1 pequena, 2 médias, 1 pequena, ___.",
+          "options": [{"key":"A","value":"1 pequena"},{"key":"B","value":"2 médias"},{"key":"C","value":"3 grandes"},{"key":"D","value":"2 pequenas"}],
+          "correct_answer": "B",
+          "feedback": "Exato! 1 pequena + 2 médias formam o padrão. As próximas são 2 médias!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "ordering",
+          "statement": "A Bruxa quer organizar estes animais do menor para o maior: elefante, formiga, cachorro, coelho.",
+          "options": [{"key":"A","value":"Formiga, coelho, cachorro, elefante"},{"key":"B","value":"Elefante, cachorro, coelho, formiga"},{"key":"C","value":"Coelho, formiga, cachorro, elefante"},{"key":"D","value":"Formiga, cachorro, coelho, elefante"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! Formiga (menor), coelho, cachorro, elefante (maior). Ordenação por tamanho!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro organizou moedas por valor: 1, 5, 10, 1, 5, ___. O que vem a seguir?",
+          "options": [{"key":"A","value":"1"},{"key":"B","value":"5"},{"key":"C","value":"10"},{"key":"D","value":"15"}],
+          "correct_answer": "C",
+          "feedback": "Correto! O padrão é 1, 5, 10 e repete. A próxima é 10!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada criou um padrão especial: 🔺🔺🔵🔺🔺🔵🔺🔺___. O que vem?",
+          "options": [{"key":"A","value":"🔺 (triângulo)"},{"key":"B","value":"🔵 (círculo)"},{"key":"C","value":"🔶 (losango)"},{"key":"D","value":"🟥 (quadrado)"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Dois triângulos + um círculo. O padrão é 🔺🔺🔵. Vem o círculo!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe viu um padrão misterioso: grande, médio, pequeno, grande, médio, ___. O que vem?",
+          "options": [{"key":"A","value":"Grande"},{"key":"B","value":"Médio"},{"key":"C","value":"Pequeno"},{"key":"D","value":"Enorme"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Grande, médio, pequeno é o padrão de 3. A próxima é pequeno!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão criou um padrão com números: 2, 4, 2, 4, 2, ___. O que vem depois?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"4"},{"key":"C","value":"6"},{"key":"D","value":"8"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! O padrão alterna: 2, 4, 2, 4... A próxima é 4!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa organizou cristais assim: 1 azul, 1 verde, 2 azuis, 1 verde, 3 azuis, 1 verde, ___. Quantos azuis vêm a seguir?",
+          "options": [{"key":"A","value":"3 azuis"},{"key":"B","value":"4 azuis"},{"key":"C","value":"5 azuis"},{"key":"D","value":"2 azuis"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! O padrão é 1 azul, 2 azuis, 3 azuis... A quantidade de azuis cresce em 1. Vêm 4 azuis!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro percebeu um padrão: alto, alto, baixo, alto, alto, baixo, ___. O que vem a seguir?",
+          "options": [{"key":"A","value":"Baixo"},{"key":"B","value":"Alto"},{"key":"C","value":"Médio"},{"key":"D","value":"Dois altos"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Alto, alto, baixo é o padrão de 3 elementos. Depois de baixo vem alto!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.2.2",
+      "episode_name": "Sequências Recursivas da Floresta",
+      "knowledge_object": "Sequências recursivas; Elementos ausentes em sequências",
+      "bncc_skills": ["EF01MA10"],
+      "order": 2,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe encontrou uma sequência mágica: 1, 2, 3, 4, ___. Qual número vem a seguir?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "B",
+          "feedback": "Correto! A sequência aumenta de 1 em 1. Depois do 4 vem o 5!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada mostrou: 10, 9, 8, 7, ___. A sequência está indo para onde?",
+          "options": [{"key":"A","value":"8 — voltando"},{"key":"B","value":"6 — diminuindo"},{"key":"C","value":"11 — crescendo"},{"key":"D","value":"10 — voltando ao início"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! A sequência diminui de 1 em 1. Depois do 7 vem o 6!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão pulou de 2 em 2 na floresta: 2, 4, 6, 8, ___. Qual é o próximo?",
+          "options": [{"key":"A","value":"9"},{"key":"B","value":"10"},{"key":"C","value":"11"},{"key":"D","value":"12"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Pulando de 2 em 2: 2, 4, 6, 8, 10. O Dragão é rápido!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "fill_in",
+          "statement": "A Bruxa escondeu um número da sequência: 1, 2, ___, 4, 5. Qual número falta?",
+          "options": [],
+          "correct_answer": "3",
+          "feedback": "Exato! A sequência é 1, 2, 3, 4, 5. O número faltando é 3!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro contou de 5 em 5: 5, 10, 15, ___. O que vem a seguir?",
+          "options": [{"key":"A","value":"16"},{"key":"B","value":"18"},{"key":"C","value":"20"},{"key":"D","value":"25"}],
+          "correct_answer": "C",
+          "feedback": "Isso mesmo! De 5 em 5: 5, 10, 15, 20. O próximo passo é 20!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada criou uma sequência que aumenta de 3 em 3: 3, 6, 9, ___. O que vem?",
+          "options": [{"key":"A","value":"10"},{"key":"B","value":"11"},{"key":"C","value":"12"},{"key":"D","value":"13"}],
+          "correct_answer": "C",
+          "feedback": "Correto! De 3 em 3: 3, 6, 9, 12. A Fada adora múltiplos de 3!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "fill_in",
+          "statement": "O Dragão pulou de 2 em 2, mas um número sumiu: 4, 6, ___, 10, 12. Qual é?",
+          "options": [],
+          "correct_answer": "8",
+          "feedback": "Muito bem! De 2 em 2: 4, 6, 8, 10, 12. O número faltando é 8!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe descobriu que a sequência 10, 8, 6, 4, ___ diminui de quanto em quanto?",
+          "options": [{"key":"A","value":"De 1 em 1"},{"key":"B","value":"De 2 em 2"},{"key":"C","value":"De 3 em 3"},{"key":"D","value":"De 4 em 4"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 10-2=8, 8-2=6, 6-2=4. A sequência diminui de 2 em 2!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa mostrou: 1, 3, 5, 7, ___. A sequência aumenta de quanto em quanto?",
+          "options": [{"key":"A","value":"1"},{"key":"B","value":"2"},{"key":"C","value":"3"},{"key":"D","value":"4"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 1+2=3, 3+2=5, 5+2=7. A sequência aumenta de 2 em 2. O próximo é 9!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "fill_in",
+          "statement": "O Cavaleiro encontrou: 15, 12, 9, ___, 3. Qual número falta?",
+          "options": [],
+          "correct_answer": "6",
+          "feedback": "Exato! A sequência diminui de 3 em 3: 15, 12, 9, 6, 3. O faltando é 6!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada faz sequências especiais: 2, 4, 6, 8, 10, ___. Qual é a regra desta sequência?",
+          "options": [{"key":"A","value":"Adiciona 1 a cada vez"},{"key":"B","value":"Adiciona 2 a cada vez"},{"key":"C","value":"Multiplica por 2"},{"key":"D","value":"Adiciona 3 a cada vez"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Cada número é 2 a mais que o anterior. São os números pares!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão criou: 1, 2, 4, ___, 16. Qual número falta nesta sequência especial?",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! 1×2=2, 2×2=4, 4×2=8, 8×2=16. A sequência dobra! O faltando é 8!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "fill_in",
+          "statement": "A Bruxa escondeu dois números: 5, ___, 15, 20, ___. Complete os espaços.",
+          "options": [],
+          "correct_answer": "10, 25",
+          "feedback": "Muito bem! De 5 em 5: 5, 10, 15, 20, 25. Os dois faltando são 10 e 25!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe viu: 20, 18, 16, 14, ___. Qual é o próximo número e qual é a regra?",
+          "options": [{"key":"A","value":"13 — diminui de 1 em 1"},{"key":"B","value":"12 — diminui de 2 em 2"},{"key":"C","value":"11 — diminui de 3 em 3"},{"key":"D","value":"10 — diminui de 4 em 4"}],
+          "correct_answer": "B",
+          "feedback": "Correto! A sequência diminui de 2 em 2. O próximo número é 12!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro encontrou a sequência mais difícil: 1, 1, 2, 3, 5, ___. Qual vem a seguir? (Dica: cada número é a soma dos dois anteriores)",
+          "options": [{"key":"A","value":"6"},{"key":"B","value":"7"},{"key":"C","value":"8"},{"key":"D","value":"9"}],
+          "correct_answer": "C",
+          "feedback": "Incrível! 3+5=8. Esta é a famosa sequência de Fibonacci! Você é um gênio matemático!"
+        }
+      ]
+    }
+  ]
+}

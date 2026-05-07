@@ -1,0 +1,353 @@
+{
+  "journey_id": "1.5",
+  "journey_name": "Acaso e Dados",
+  "thematic_unit": "Probabilidade e Estatística",
+  "order": 5,
+  "episodes": [
+    {
+      "episode_id": "1.5.1",
+      "episode_name": "Aventura do Acaso",
+      "knowledge_object": "Noção de acaso; Classificação de eventos como certos, prováveis, improváveis",
+      "bncc_skills": ["EF01MA20"],
+      "order": 1,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe joga uma moeda. Pode sair 'cara' ou 'coroa'. Isso é um exemplo de...",
+          "options": [{"key":"A","value":"Algo certo (vai acontecer sempre)"},{"key":"B","value":"Algo impossível (nunca vai acontecer)"},{"key":"C","value":"Algo aleatório (depende do acaso)"},{"key":"D","value":"Algo proibido"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Jogar moeda é um evento aleatório. Não sabemos o resultado antes de jogar!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O sol nasce todo dia de manhã. Isso é um evento...",
+          "options": [{"key":"A","value":"Impossível"},{"key":"B","value":"Improvável"},{"key":"C","value":"Provável"},{"key":"D","value":"Certo"}],
+          "correct_answer": "D",
+          "feedback": "Muito bem! O sol sempre nasce de manhã. É um evento CERTO!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão tem um saco com 5 pedras vermelhas. Sem olhar, ele pega uma pedra. Qual a cor?",
+          "options": [{"key":"A","value":"Pode ser qualquer cor"},{"key":"B","value":"Certamente vermelha"},{"key":"C","value":"Certamente azul"},{"key":"D","value":"Não tem como saber"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Todas as pedras são vermelhas, então é CERTO que vai pegar uma vermelha!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa quer que a neve caia no Brasil em janeiro. Isso é...",
+          "options": [{"key":"A","value":"Muito provável"},{"key":"B","value":"Certo"},{"key":"C","value":"Muito improvável"},{"key":"D","value":"Impossível"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Em janeiro no Brasil é verão, então neve é muito improvável (quase impossível)!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada joga um dado de 6 faces (1 a 6). Ela quer tirar 7. Isso é...",
+          "options": [{"key":"A","value":"Muito provável"},{"key":"B","value":"Provável"},{"key":"C","value":"Improvável"},{"key":"D","value":"Impossível"}],
+          "correct_answer": "D",
+          "feedback": "Exato! Um dado de 6 faces só tem números de 1 a 6. Tirar 7 é IMPOSSÍVEL!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro tem um saco com 3 bolas azuis e 1 bola vermelha. Ele pega uma sem olhar. Qual cor é MAIS PROVÁVEL?",
+          "options": [{"key":"A","value":"Vermelha, porque é especial"},{"key":"B","value":"Azul, porque tem mais"},{"key":"C","value":"As duas são igualmente prováveis"},{"key":"D","value":"Impossível dizer"}],
+          "correct_answer": "B",
+          "feedback": "Correto! 3 azuis vs 1 vermelha. Tem mais azul, então é mais provável pegar azul!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada joga um dado com as faces: 1, 1, 1, 2, 2, 3. Qual número é mais provável de sair?",
+          "options": [{"key":"A","value":"1 (aparece 3 vezes)"},{"key":"B","value":"2 (aparece 2 vezes)"},{"key":"C","value":"3 (aparece 1 vez)"},{"key":"D","value":"Todos são igualmente prováveis"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! O 1 aparece 3 vezes em 6 faces. É o mais provável de sair!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe vai amanhã para a floresta. Pode chover ou fazer sol. O evento 'vai chover amanhã' é...",
+          "options": [{"key":"A","value":"Impossível"},{"key":"B","value":"Certo"},{"key":"C","value":"Possível (mas não certo)"},{"key":"D","value":"Improvável"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Chuva pode acontecer, mas não é certeza. É um evento possível!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Dragão tem um saco com 10 pedras: 8 verdes e 2 amarelas. Pegar uma amarela é...",
+          "options": [{"key":"A","value":"Impossível"},{"key":"B","value":"Muito provável"},{"key":"C","value":"Pouco provável"},{"key":"D","value":"Certo"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 2 de 10 são amarelas. É possível, mas pouco provável. 8 de 10 são verdes!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa joga uma moeda 4 vezes. Saiu cara nas 4 vezes. Na 5ª jogada, o que é mais provável?",
+          "options": [{"key":"A","value":"Cara, porque tem uma sequência"},{"key":"B","value":"Coroa, porque está 'na hora'"},{"key":"C","value":"Cara e coroa são igualmente prováveis"},{"key":"D","value":"Não é possível prever"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! Cada jogada é independente. Cara e coroa sempre têm a mesma chance, independente do que saiu antes!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro tem um baralho com cartas de 1 a 10. Ele quer tirar um número maior que 8. Quais chances ele tem?",
+          "options": [{"key":"A","value":"Nenhuma (impossível)"},{"key":"B","value":"Poucas (2 de 10 cartas)"},{"key":"C","value":"Muitas (8 de 10 cartas)"},{"key":"D","value":"Certeza (todas são maiores que 8)"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Só os números 9 e 10 são maiores que 8. São 2 de 10 possibilidades. Pouco provável!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada tem um saco com bolas: 5 vermelhas, 3 azuis, 2 verdes. Qual é a probabilidade de pegar uma verde? (de 0 a 10 bolinhas)",
+          "options": [{"key":"A","value":"2 de 10 (pouco provável)"},{"key":"B","value":"5 de 10 (provável)"},{"key":"C","value":"3 de 10 (um pouco provável)"},{"key":"D","value":"Impossível"}],
+          "correct_answer": "A",
+          "feedback": "Excelente! 2 verdes de 10 total. A chance de pegar verde é 2 em 10, que é pouco provável!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe quer lançar um dado e tirar número PAR (2, 4 ou 6). Num dado de 6 faces, qual a chance?",
+          "options": [{"key":"A","value":"1 de 6"},{"key":"B","value":"2 de 6"},{"key":"C","value":"3 de 6 (metade)"},{"key":"D","value":"4 de 6"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! No dado: 2, 4, 6 são pares (3 faces). 3 de 6 = metade das possibilidades. Provável!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão diz: 'Tenho 100% de certeza que vai chover amanhã.' Isso é um evento...",
+          "options": [{"key":"A","value":"Improvável"},{"key":"B","value":"Provável"},{"key":"C","value":"Certo (se o Dragão tem 100%)"},{"key":"D","value":"Impossível dizer"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 100% de certeza = evento CERTO. Claro que previsões raramente são 100% certas na realidade!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa criou um dado especial: todas as 6 faces mostram o número 4. O Cavaleiro joga esse dado. O que vai sair?",
+          "options": [{"key":"A","value":"Qualquer número de 1 a 6"},{"key":"B","value":"Certamente o número 4"},{"key":"C","value":"Depende da sorte"},{"key":"D","value":"Impossível saber"}],
+          "correct_answer": "B",
+          "feedback": "Exato! Se todas as faces são 4, o resultado é CERTO: sempre sai 4. Acaso zero!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.5.2",
+      "episode_name": "Tabelas Secretas da Bruxa",
+      "knowledge_object": "Leitura de dados em tabelas e gráficos de colunas simples",
+      "bncc_skills": ["EF01MA21"],
+      "order": 2,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A tabela do Príncipe mostra: Maçãs=3, Bananas=5, Uvas=2. Qual fruta tem MAIS?",
+          "options": [{"key":"A","value":"Maçãs"},{"key":"B","value":"Bananas"},{"key":"C","value":"Uvas"},{"key":"D","value":"Todas iguais"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Bananas = 5, que é o maior número. As bananas são as mais numerosas!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "No gráfico da Bruxa, a coluna de Dragões tem altura 4 e a coluna de Fadas tem altura 2. Qual grupo tem mais?",
+          "options": [{"key":"A","value":"Fadas (2)"},{"key":"B","value":"Dragões (4)"},{"key":"C","value":"Os dois têm igual"},{"key":"D","value":"Não dá para saber"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! Dragões=4, Fadas=2. A coluna de Dragões é maior. Há mais Dragões!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "Tabela de brinquedos: Carrinhos=6, Bonecas=4, Bolas=6. Qual brinquedo tem MENOS?",
+          "options": [{"key":"A","value":"Carrinhos"},{"key":"B","value":"Bonecas"},{"key":"C","value":"Bolas"},{"key":"D","value":"Todos iguais"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Bonecas=4 é o menor número. As bonecas são as menos numerosas!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "No gráfico do Cavaleiro: Espadas=5, Escudos=5. O que isso significa?",
+          "options": [{"key":"A","value":"Há mais espadas do que escudos"},{"key":"B","value":"Há mais escudos do que espadas"},{"key":"C","value":"Espadas e escudos têm a mesma quantidade"},{"key":"D","value":"Nenhum dos dois existe"}],
+          "correct_answer": "C",
+          "feedback": "Exato! Colunas de mesma altura = mesma quantidade. 5 espadas e 5 escudos!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A tabela do Dragão: Ovos=3. O que o número 3 representa nesta tabela?",
+          "options": [{"key":"A","value":"A cor dos ovos"},{"key":"B","value":"O peso dos ovos"},{"key":"C","value":"A quantidade de ovos"},{"key":"D","value":"O tamanho dos ovos"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Numa tabela de contagem, o número representa a quantidade. O Dragão tem 3 ovos!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Tabela de animais do reino: Dragões=4, Fadas=7, Cavaleiros=3. Qual é a ordem do MAIS ao MENOS numeroso?",
+          "options": [{"key":"A","value":"Fadas, Dragões, Cavaleiros"},{"key":"B","value":"Cavaleiros, Dragões, Fadas"},{"key":"C","value":"Dragões, Fadas, Cavaleiros"},{"key":"D","value":"Fadas, Cavaleiros, Dragões"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! Fadas(7) > Dragões(4) > Cavaleiros(3). Do mais ao menos numeroso!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Gráfico de frutas colhidas: Maçãs=8, Peras=5, Laranjas=3. Quantas frutas foram colhidas no total?",
+          "options": [{"key":"A","value":"13"},{"key":"B","value":"15"},{"key":"C","value":"16"},{"key":"D","value":"18"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 8 + 5 + 3 = 16 frutas no total. Lendo e somando a tabela!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa tem uma tabela que mostra dias de chuva: Jan=5, Fev=3, Mar=8. Em qual mês choveu mais?",
+          "options": [{"key":"A","value":"Janeiro"},{"key":"B","value":"Fevereiro"},{"key":"C","value":"Março"},{"key":"D","value":"Todos iguais"}],
+          "correct_answer": "C",
+          "feedback": "Exato! Março=8 é o maior valor. Em março choveu mais!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "No gráfico do Príncipe: Segundo é o dobro do Primeiro. Primeiro=3. Quanto tem o Segundo?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"5"},{"key":"C","value":"6"},{"key":"D","value":"7"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Dobro de 3 = 6. A coluna do Segundo tem altura 6!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "Tabela de notas de aventureiros: Ana=9, Bruno=7, Clara=9, Diego=6. Quantos aventureiros têm nota 9?",
+          "options": [{"key":"A","value":"1"},{"key":"B","value":"2"},{"key":"C","value":"3"},{"key":"D","value":"4"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Ana=9 e Clara=9. São 2 aventureiros com nota 9!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "No gráfico de cores favoritas: Azul=10, Verde=6, Vermelho=4. Quantas pessoas escolheram azul a mais que vermelho?",
+          "options": [{"key":"A","value":"4"},{"key":"B","value":"6"},{"key":"C","value":"8"},{"key":"D","value":"10"}],
+          "correct_answer": "B",
+          "feedback": "Exato! 10 - 4 = 6. Seis pessoas a mais escolheram azul comparado ao vermelho!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "Tabela de pontos: Príncipe=15, Fada=12, Dragão=18, Cavaleiro=9. Quem está em 2º lugar?",
+          "options": [{"key":"A","value":"Príncipe (15)"},{"key":"B","value":"Fada (12)"},{"key":"C","value":"Dragão (18)"},{"key":"D","value":"Cavaleiro (9)"}],
+          "correct_answer": "A",
+          "feedback": "Muito bem! Ordem: Dragão(18), Príncipe(15), Fada(12), Cavaleiro(9). O Príncipe está em 2º lugar!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa registrou temperatura por 4 dias: Seg=20°, Ter=25°, Qua=22°, Qui=18°. Qual a diferença entre o dia mais quente e o mais frio?",
+          "options": [{"key":"A","value":"5 graus"},{"key":"B","value":"6 graus"},{"key":"C","value":"7 graus"},{"key":"D","value":"8 graus"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Mais quente = Terça (25°), mais frio = Quinta (18°). 25 - 18 = 7 graus de diferença!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "Gráfico de livros lidos por mês: Jan=4, Fev=2, Mar=6, Abr=4. No total dos 4 meses, quantos livros foram lidos?",
+          "options": [{"key":"A","value":"14"},{"key":"B","value":"15"},{"key":"C","value":"16"},{"key":"D","value":"17"}],
+          "correct_answer": "C",
+          "feedback": "Excelente! 4 + 2 + 6 + 4 = 16 livros no total. Você sabe somar dados de uma tabela!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Cavaleiro fez um gráfico de animais por cor: Vermelhos=3, Azuis=5, Verdes=2, Amarelos=4. Qual percentagem (de 14 total) são os azuis?",
+          "options": [{"key":"A","value":"Menos de um terço"},{"key":"B","value":"Mais de um terço"},{"key":"C","value":"Metade"},{"key":"D","value":"A maioria"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! 5 de 14 é um terço de 14 seria ≈4,6. Então 5 é um pouco mais que um terço. Você interpreta dados com raciocínio!"
+        }
+      ]
+    },
+    {
+      "episode_id": "1.5.3",
+      "episode_name": "Coleta de Tesouros",
+      "knowledge_object": "Coleta e organização de dados; Representação pessoal de dados",
+      "bncc_skills": ["EF01MA22"],
+      "order": 3,
+      "total_phases": 15,
+      "questions": [
+        {
+          "phase": 1, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Príncipe quer saber quantos amigos preferem dragões ou fadas. O que ele deve fazer primeiro?",
+          "options": [{"key":"A","value":"Desenhar um gráfico"},{"key":"B","value":"Perguntar a cada amigo o que prefere"},{"key":"C","value":"Adivinhar a resposta"},{"key":"D","value":"Contar apenas os que gostam de dragões"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Para coletar dados, primeiro precisamos perguntar a cada pessoa. Coleta de dados!"
+        },
+        {
+          "phase": 2, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Fada perguntou a 5 amigos a cor favorita. 3 disseram azul e 2 disseram verde. O que esses números representam?",
+          "options": [{"key":"A","value":"As idades dos amigos"},{"key":"B","value":"A quantidade de pessoas que escolheu cada cor"},{"key":"C","value":"O número de cores no arco-íris"},{"key":"D","value":"Os pontos de cada amigo"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! 3 pessoas preferem azul e 2 preferem verde. Os números representam contagens!"
+        },
+        {
+          "phase": 3, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "A Bruxa organiza seus dados em uma tabela. Para que serve a tabela?",
+          "options": [{"key":"A","value":"Para comer"},{"key":"B","value":"Para guardar objetos"},{"key":"C","value":"Para organizar informações de forma clara"},{"key":"D","value":"Para medir comprimentos"}],
+          "correct_answer": "C",
+          "feedback": "Correto! Tabelas servem para organizar informações de forma clara e fácil de entender!"
+        },
+        {
+          "phase": 4, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Cavaleiro perguntou a 6 soldados qual arma preferem: 4 escolheram espada, 2 escolheram arco. Ele quer fazer uma tabela. O que ele escreve?",
+          "options": [{"key":"A","value":"Espada=4, Arco=2"},{"key":"B","value":"Espada=2, Arco=4"},{"key":"C","value":"Apenas 'espada' sem número"},{"key":"D","value":"Apenas o número total (6)"}],
+          "correct_answer": "A",
+          "feedback": "Exato! A tabela mostra: Espada=4, Arco=2. Cada opção com sua quantidade!"
+        },
+        {
+          "phase": 5, "difficulty": "easy", "type": "multiple_choice",
+          "statement": "O Dragão está fazendo uma pesquisa. Ele perguntou a 3 pessoas e vai perguntar a mais 4. Quantas pessoas ao total vão participar?",
+          "options": [{"key":"A","value":"3"},{"key":"B","value":"4"},{"key":"C","value":"7"},{"key":"D","value":"12"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 3 + 4 = 7 pessoas. O Dragão vai coletar dados de 7 pessoas!"
+        },
+        {
+          "phase": 6, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada fez uma pesquisa sobre animais favoritos: Dragão=5, Fada=3, Unicórnio=7, Cavaleiro=2. Quantas pessoas responderam ao total?",
+          "options": [{"key":"A","value":"15"},{"key":"B","value":"16"},{"key":"C","value":"17"},{"key":"D","value":"18"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 5 + 3 + 7 + 2 = 17 pessoas. A Fada coletou dados de 17 pessoas!"
+        },
+        {
+          "phase": 7, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa perguntou a sua turma: 'Você tem animais em casa? Sim ou Não.' Ela recebeu: Sim=12, Não=5. Qual é a variável da pesquisa?",
+          "options": [{"key":"A","value":"Se a pessoa tem animais em casa"},{"key":"B","value":"Quantos animais cada pessoa tem"},{"key":"C","value":"O nome dos animais"},{"key":"D","value":"O tipo de animal"}],
+          "correct_answer": "A",
+          "feedback": "Correto! A variável é a pergunta: 'Tem animais em casa (sim ou não)?' Isso é o que está sendo investigado!"
+        },
+        {
+          "phase": 8, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Príncipe perguntou aos 15 amigos a esporte favorito: Futebol=8, Natação=4, Corrida=3. A soma dos dados está correta?",
+          "options": [{"key":"A","value":"Sim, 8+4+3=15"},{"key":"B","value":"Não, 8+4+3=16"},{"key":"C","value":"Não, faltam dados"},{"key":"D","value":"Não dá para verificar"}],
+          "correct_answer": "A",
+          "feedback": "Excelente! 8 + 4 + 3 = 15. A soma confere com o total de amigos. Os dados estão corretos!"
+        },
+        {
+          "phase": 9, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "O Cavaleiro organizou dados de temperatura em 5 dias: 20, 22, 19, 23, 21. Qual foi o dia mais quente?",
+          "options": [{"key":"A","value":"O dia com temperatura 19"},{"key":"B","value":"O dia com temperatura 20"},{"key":"C","value":"O dia com temperatura 23"},{"key":"D","value":"O dia com temperatura 21"}],
+          "correct_answer": "C",
+          "feedback": "Correto! 23 é o maior número. O dia com 23 graus foi o mais quente!"
+        },
+        {
+          "phase": 10, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Fada coletou dados sobre cor dos olhos na turma: Castanhos=10, Verdes=3, Azuis=2. Qual a cor mais comum?",
+          "options": [{"key":"A","value":"Verdes"},{"key":"B","value":"Azuis"},{"key":"C","value":"Castanhos"},{"key":"D","value":"Todas iguais"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! Castanhos=10 é o maior número. Os olhos castanhos são os mais comuns!"
+        },
+        {
+          "phase": 11, "difficulty": "medium", "type": "multiple_choice",
+          "statement": "A Bruxa quer mostrar seus dados de forma visual, com barras. Qual tipo de representação ela vai usar?",
+          "options": [{"key":"A","value":"Uma tabela de números"},{"key":"B","value":"Um gráfico de barras/colunas"},{"key":"C","value":"Um texto descritivo"},{"key":"D","value":"Uma lista de nomes"}],
+          "correct_answer": "B",
+          "feedback": "Correto! Para representação visual com barras, usamos gráfico de barras ou colunas!"
+        },
+        {
+          "phase": 12, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Dragão quer saber se os amigos preferem manhã ou tarde para aventuras. Ele perguntou a 20 amigos: Manhã=12, Tarde=8. Quantos amigos a MAIS preferem manhã?",
+          "options": [{"key":"A","value":"2"},{"key":"B","value":"3"},{"key":"C","value":"4"},{"key":"D","value":"5"}],
+          "correct_answer": "C",
+          "feedback": "Muito bem! 12 - 8 = 4. Quatro amigos a mais preferem a manhã para aventuras!"
+        },
+        {
+          "phase": 13, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "O Príncipe fez uma pesquisa de brincadeiras favoritas com 25 crianças. Esconde-esconde=10, Pega-pega=8, Queimada=7. Todos responderam?",
+          "options": [{"key":"A","value":"Sim, pois 10+8+7=25"},{"key":"B","value":"Não, pois 10+8+7=24, faltou 1"},{"key":"C","value":"Sim, pois há 3 opções"},{"key":"D","value":"Não é possível verificar"}],
+          "correct_answer": "A",
+          "feedback": "Excelente! 10 + 8 + 7 = 25. Todos responderam! A pesquisa está completa!"
+        },
+        {
+          "phase": 14, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Fada coletou dados de 3 turmas: Turma A=15 alunos, Turma B=18 alunos, Turma C=12 alunos. Qual a média de alunos por turma?",
+          "options": [{"key":"A","value":"13 alunos"},{"key":"B","value":"15 alunos"},{"key":"C","value":"16 alunos"},{"key":"D","value":"18 alunos"}],
+          "correct_answer": "B",
+          "feedback": "Muito bem! (15 + 18 + 12) ÷ 3 = 45 ÷ 3 = 15. A média é de 15 alunos por turma!"
+        },
+        {
+          "phase": 15, "difficulty": "hard", "type": "multiple_choice",
+          "statement": "A Bruxa fez pesquisa sobre tipos de maçãs favoritas. Depois criou uma tabela E um gráfico com os mesmos dados. Por que usar os dois?",
+          "options": [{"key":"A","value":"Para ter mais trabalho"},{"key":"B","value":"A tabela mostra os números exatos; o gráfico facilita a comparação visual"},{"key":"C","value":"O gráfico substitui a tabela"},{"key":"D","value":"A tabela substitui o gráfico"}],
+          "correct_answer": "B",
+          "feedback": "Excelente! Tabela = precisão nos números. Gráfico = comparação visual rápida. Os dois se complementam!"
+        }
+      ]
+    }
+  ]
+}
