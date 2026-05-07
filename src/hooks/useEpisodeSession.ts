@@ -25,6 +25,13 @@ export interface UseEpisodeSessionReturn {
   restartSession: () => void;
 }
 
+const SESSION_QUESTION_COUNT = 10;
+
+function sampleQuestions(pool: ContentQuestion[], n: number): ContentQuestion[] {
+  const shuffled = [...pool].sort(() => Math.random() - 0.5);
+  return shuffled.slice(0, Math.min(n, pool.length));
+}
+
 function calcStars(correct: number, total: number): number {
   if (total === 0) return 0;
   if (correct === total) return 3;
@@ -33,7 +40,9 @@ function calcStars(correct: number, total: number): number {
 }
 
 export function useEpisodeSession(episode: Episode): UseEpisodeSessionReturn {
-  const questions = episode.questions;
+  const [questions] = useState<ContentQuestion[]>(() =>
+    sampleQuestions(episode.questions, SESSION_QUESTION_COUNT)
+  );
   const total = questions.length;
 
   const addXP = useStore((s) => s.addXP);
