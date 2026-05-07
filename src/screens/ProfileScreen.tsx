@@ -46,7 +46,7 @@ function BadgeCard({ icon, bg, name, sub, locked = false }: {
       imageStyle={bc.cardImg}
       resizeMode="stretch"
     >
-      <View style={[bc.iconBox, { backgroundColor: bg }]}>
+      <View style={[bc.iconBox]}>
         <Text style={{ fontSize: 24 }}>{icon}</Text>
       </View>
       <Text style={bc.name}>{name}</Text>

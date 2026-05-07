@@ -47,19 +47,21 @@ function StatStrip() {
 
 
 // ─── WeekStrip ─────────────────────────────────────────────────
-// activity[0] = 6 days ago … activity[6] = today (rolling window)
+// Exibe Seg–Dom fixo; activity[6] = hoje, activity[6 - n] = n dias atrás
 function WeekStrip({ activity }: { activity: boolean[] }) {
   const raw = new Date().getDay();
-  const todayDow = raw === 0 ? 6 : raw - 1; // convert JS Sun=0 → Mon=0
+  const todayDow = raw === 0 ? 6 : raw - 1; // Mon=0 … Sun=6
 
   return (
     <View style={ws.row}>
-      {activity.map((isDone, i) => {
-        const dow = (todayDow - (6 - i) + 7) % 7;
-        const isToday = i === 6;
+      {[0, 1, 2, 3, 4, 5, 6].map((d) => {
+        const daysAgo = todayDow - d;
+        const isFuture = daysAgo < 0;
+        const isDone = !isFuture && (activity[6 - daysAgo] ?? false);
+        const isToday = d === todayDow;
         return (
-          <View key={i} style={ws.col}>
-            <Text style={[ws.label, isToday && ws.labelToday]}>{t.weekDays[dow]}</Text>
+          <View key={d} style={[ws.col, isFuture && { opacity: 0.35 }]}>
+            <Text style={[ws.label, isToday && ws.labelToday]}>{t.weekDays[d]}</Text>
             <View style={[ws.circle, isDone && ws.circleDone, isToday && !isDone && ws.circleToday]}>
               {isDone && <Text style={{ fontSize: 16 }}>🔥</Text>}
               {!isDone && isToday && <Text style={{ fontSize: 14 }}>🔥</Text>}

@@ -3,7 +3,7 @@ import { useStore } from '../store';
 import { calculateXPGain } from '../game';
 import type { Episode, ContentQuestion } from '../types/content';
 
-export const FEEDBACK_DELAY = 9000;
+export const FEEDBACK_DELAY = 4500;
 
 export type EpisodeAnswerState = 'idle' | 'correct' | 'wrong' | 'timeout';
 
