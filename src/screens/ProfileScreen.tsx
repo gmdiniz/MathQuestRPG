@@ -102,10 +102,10 @@ export function ProfileScreen() {
         resizeMode="cover"
       >
         {/* Vignette */}
-        <LinearGradient colors={['rgba(0,0,0,0.55)', 'transparent']} style={styles.vigTop} />
-        <LinearGradient colors={['transparent', 'rgba(0,0,0,0.55)']} style={styles.vigBottom} />
-        <LinearGradient colors={['rgba(0,0,0,0.4)', 'transparent']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.vigLeft} />
-        <LinearGradient colors={['transparent', 'rgba(0,0,0,0.4)']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.vigRight} />
+        <LinearGradient colors={['rgba(0,0,0,0.15)', 'transparent']} style={styles.vigTop} />
+        <LinearGradient colors={['transparent', 'rgba(0,0,0,0.15)']} style={styles.vigBottom} />
+        <LinearGradient colors={['rgba(0,0,0,0.1)', 'transparent']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.vigLeft} />
+        <LinearGradient colors={['transparent', 'rgba(0,0,0,0.1)']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.vigRight} />
         {/* Metallic borders */}
         <LinearGradient colors={['#5A3E10', '#C8951B', '#F0C040', '#C8951B', '#5A3E10']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.metalBorderTop} />
         <LinearGradient colors={['#5A3E10', '#C8951B', '#F0C040', '#C8951B', '#5A3E10']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={styles.metalBorderBottom} />

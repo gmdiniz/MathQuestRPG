@@ -6,7 +6,7 @@ type Props = { children: React.ReactNode };
 export function ScreenBackground({ children }: Props) {
   return (
     <ImageBackground
-      source={require('../../assets/scroll-background.jpg')}
+      source={require('../../assets/grunge-paper-background.jpg')}
       style={styles.root}
       resizeMode="cover"
     >

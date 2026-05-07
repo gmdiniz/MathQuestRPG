@@ -4,7 +4,8 @@ import { Colors, Fonts } from '../theme';
 export const ps = StyleSheet.create({
   box: {
     flex: 1,
-    padding: 10,
+    padding: 8,
+    paddingTop: 18,
     alignItems: 'center',
     justifyContent: 'center',
     minHeight: 80,
@@ -19,14 +20,14 @@ export const ps = StyleSheet.create({
 export const bc = StyleSheet.create({
   card: {
     flex: 1, borderRadius: 14, padding: 12,
-    alignItems: 'center', gap: 6,
+    alignItems: 'center',
     shadowColor: '#7A5A2E', shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.3, shadowRadius: 8, elevation: 4,
   },
   cardImg: { borderRadius: 14 },
   iconBox: { width: 52, height: 52, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
   name: { fontSize: 12, fontFamily: Fonts.bold, color: Colors.ink, textAlign: 'center' },
-  sub: { fontSize: 10, fontFamily: Fonts.regular, color: Colors.textMuted, textAlign: 'center' },
+  sub: { fontSize: 10, fontFamily: Fonts.bold, color: Colors.textMuted, textAlign: 'center', marginBottom: 8 },
 });
 
 export const hr = StyleSheet.create({
@@ -58,7 +59,7 @@ export const styles = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
     paddingHorizontal: 20, paddingTop: 12,
   },
-  headerTitle: { fontSize: 11, fontFamily: Fonts.bold, color: 'rgba(255,255,255,0.6)', letterSpacing: 1 },
+  headerTitle: { fontSize: 14, fontFamily: Fonts.bold, color: 'rgba(255,255,255,0.6)', letterSpacing: 1 },
 
   avatarRow: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 12, paddingHorizontal: 20 },
   avatarWrap: {
